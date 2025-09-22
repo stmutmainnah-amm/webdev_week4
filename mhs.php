@@ -22,7 +22,7 @@ class Mahasiswa {
         echo "Email: " . $this->email . "<br>";
         echo "Foto: <img src='" . $this->foto . "' alt='img' width='100'><br>";
     }
-}
+
 public function setid ($id) {
     $this->id = $id;
 }
@@ -75,4 +75,5 @@ public function tampilkanData() {
     echo "Jurusan: " . $this->jurusan . "<br>";
     echo "Email: " . $this->email . "<br>";
     echo "Foto: <img src='" . $this->foto . "' alt='img' width='100'><br>";
+}
 }

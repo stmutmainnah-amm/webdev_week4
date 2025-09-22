@@ -10,7 +10,6 @@ class Kelas {
         $this->ruangKelas = $ruangKelas;
         $this->mahasiswa = $mahasiswa;
     }
-
     public function setRuangKelas($ruangKelas) {
         $this->ruangKelas = $ruangKelas;
     }
@@ -24,13 +23,14 @@ class Kelas {
         return $this->mahasiswa;
     }
     public function tampilkanKelas() {
+        if ($this->mahasiswa) {
         echo "Ruang Kelas: " . $this->ruangKelas . "<br>";
         echo "Mahasiswa:<br>";
         $this->mahasiswa->tampilkanData();
-      else {
+    } else {
         echo "Tidak ada mahasiswa di kelas ini.<br>";
       }
         echo "<hr>";
     }
+    }
 
-}

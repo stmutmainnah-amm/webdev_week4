@@ -27,22 +27,4 @@ class MhsBeasiswa extends Mahasiswa {
         echo "IPK: " . $this->ipk . "<br>";
         echo "Beasiswa: " . $this->jenisBeasiswa . "<br><br>";
     }
-
-    class Kelas {
-        public Mahasiswa $mahasiswa;
-        public $ruangKelas;
-    
-        // Konstruktor
-        public function __construct($ruangKelas, Mahasiswa $mahasiswa) {
-            $this->ruangKelas = $ruangKelas;
-            $this->mahasiswa = $mahasiswa;
-        }
-    
-        public function tampilkanKelas() {
-            echo "Ruang Kelas: " . $this->ruangKelas . "<br>";
-            echo "Mahasiswa:<br>";
-            $this->mahasiswa->tampilkanData();
-            echo "<hr>";
-        }
-    }
 }
